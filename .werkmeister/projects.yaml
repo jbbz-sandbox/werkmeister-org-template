@@ -1,0 +1,16 @@
+# Projects that everyone in the organization shares: the issue tracker, its project and board.
+#
+# Never put an email, a password, a token or `default` here. Werkmeister ignores the whole
+# file if it finds one. Each person adds their own with `werkmeister project add`.
+#
+# To use the example, remove the "# " from the lines below and change them.
+#   site     your Jira address
+#   project  the Jira project key
+#   board    its number (in the board's address) and the column that holds work ready to start
+#   repos    the repos whose work goes to this project
+
+# projects:
+#   my-project:
+#     tracker: { id: jira, site: https://YOUR-SITE.atlassian.net, project: ABC }
+#     board: { id: 1, ready: To Do }
+#     repos: [my-repo]

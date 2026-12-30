@@ -1,0 +1,17 @@
+# Archetypes: named sets of defaults that services in several repos share.
+# A service uses one with `archetype: <name>` in its own repo's .werkmeister/services.yaml.
+#
+# Put only archetypes here. Define each service in the repo that holds its code.
+# Review changes with care: `test` runs as a command, and `stages` text steers agents.
+#
+# To use the example, remove the "# " from the lines below, change them, merge the change,
+# then run `werkmeister registry sync` on each machine. The name must not be taken by
+# werkmeister or by another repo. Every field is optional.
+
+# archetypes:
+#   org-api:
+#     standards: [testing]
+#     test: "npm test -w {service}"
+#     validate: "Call the changed endpoint and check the response."
+#     stages:
+#       implement: "Update the API description in the same change."
